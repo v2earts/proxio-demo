@@ -1,0 +1,19 @@
+[
+  {
+    "id": "merlion-park",
+    "name": "Merlion Park",
+    "district": "Marina Bay",
+    "category": "Waterfront landmark",
+    "coordinates": [
+      103.854552,
+      1.287
+    ],
+    "description": "Singapore’s lion-headed, fish-tailed Merlion stands where the river meets Marina Bay. The waterfront promenade looks across to Marina Bay Sands.",
+    "photo": "photos/merlion.webp",
+    "photoAlt": "The Merlion fountain facing Marina Bay Sands across the water",
+    "photoCredit": "ProjectManhattan",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Marina_Bay_Sands_and_Merlion.jpg",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  }
+]
