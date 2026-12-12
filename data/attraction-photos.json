@@ -1,0 +1,746 @@
+{
+  "stb-1000": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Bras_Basah_%289711279392%29.jpg/500px-Bras_Basah_%289711279392%29.jpg",
+    "photoAlt": "Bras Basah.Bugis, Singapore Cultural District",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Bras_Basah_(9711279392).jpg",
+    "photoCredit": "Erwin Soo from Singapore, Singapore",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "stb-1001": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Interior_of_the_National_Gallery_Singapore.jpg/500px-Interior_of_the_National_Gallery_Singapore.jpg",
+    "photoAlt": "National Gallery Singapore",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Interior_of_the_National_Gallery_Singapore.jpg",
+    "photoCredit": "Basile Morin",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "stb-1002": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Masjid_Sultan%2C_Singapore_%282023_June%29_-_img_07.jpg/500px-Masjid_Sultan%2C_Singapore_%282023_June%29_-_img_07.jpg",
+    "photoAlt": "Sultan Mosque (Masjid Sultan) Singapore",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Masjid_Sultan,_Singapore_(2023_June)_-_img_07.jpg",
+    "photoCredit": "Chainwit.",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "stb-1003": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Gopuram_-_Sri_Mariamman_Temple_Singapore_%282023%29_-_img_01.jpg/500px-Gopuram_-_Sri_Mariamman_Temple_Singapore_%282023%29_-_img_01.jpg",
+    "photoAlt": "Sri Mariamman Temple: Hindu Temple in Singapore",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Gopuram_-_Sri_Mariamman_Temple_Singapore_(2023)_-_img_01.jpg",
+    "photoCredit": "Chainwit.",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "stb-1004": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Armenian_Church_of_Saint_Gregory_the_Illuminator_%D5%8D%D5%B8%D6%82%D6%80%D5%A2_%D4%B3%D6%80%D5%AB%D5%A3%D5%B8%D6%80_%D4%BC%D5%B8%D6%82%D5%BD%D5%A1%D5%BE%D5%B8%D6%80%D5%AB%D5%B9_%D5%A5%D5%AF%D5%A5%D5%B2%D5%A5%D6%81%D5%AB_%28%D5%8D%D5%AB%D5%B6%D5%A3%D5%A1%D5%BA%D5%B8%D6%82%D6%80%29_01.jpg/500px-Armenian_Church_of_Saint_Gregory_the_Illuminator_%D5%8D%D5%B8%D6%82%D6%80%D5%A2_%D4%B3%D6%80%D5%AB%D5%A3%D5%B8%D6%80_%D4%BC%D5%B8%D6%82%D5%BD%D5%A1%D5%BE%D5%B8%D6%80%D5%AB%D5%B9_%D5%A5%D5%AF%D5%A5%D5%B2%D5%A5%D6%81%D5%AB_%28%D5%8D%D5%AB%D5%B6%D5%A3%D5%A1%D5%BA%D5%B8%D6%82%D6%80%29_01.jpg",
+    "photoAlt": "Armenian Church in Singapore",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Armenian_Church_of_Saint_Gregory_the_Illuminator_%D5%8D%D5%B8%D6%82%D6%80%D5%A2_%D4%B3%D6%80%D5%AB%D5%A3%D5%B8%D6%80_%D4%BC%D5%B8%D6%82%D5%BD%D5%A1%D5%BE%D5%B8%D6%80%D5%AB%D5%B9_%D5%A5%D5%AF%D5%A5%D5%B2%D5%A5%D6%81%D5%AB_(%D5%8D%D5%AB%D5%B6%D5%A3%D5%A1%D5%BA%D5%B8%D6%82%D6%80)_01.jpg",
+    "photoCredit": "Chainwit.",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "stb-1005": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Chijmes_in_Singapore.jpg/500px-Chijmes_in_Singapore.jpg",
+    "photoAlt": "CHIJMES Singapore",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Chijmes_in_Singapore.jpg",
+    "photoCredit": "Eustaquio Santimano",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "stb-1006": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Saint_Andrew%27s_Cathedral%2C_Singapore_-_20090911.jpg/500px-Saint_Andrew%27s_Cathedral%2C_Singapore_-_20090911.jpg",
+    "photoAlt": "St Andrew’s Cathedral- Singapore Architecture Landmark",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Saint_Andrew%27s_Cathedral,_Singapore_-_20090911.jpg",
+    "photoCredit": "Someformofhuman.",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "stb-1009": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/2016_Singapur%2C_Chinatown%2C_Ulica_Smitha_-_Chinatown_Food_Street_%2805%29.jpg/500px-2016_Singapur%2C_Chinatown%2C_Ulica_Smitha_-_Chinatown_Food_Street_%2805%29.jpg",
+    "photoAlt": "Chinatown Food Street",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:2016_Singapur,_Chinatown,_Ulica_Smitha_-_Chinatown_Food_Street_(05).jpg",
+    "photoCredit": "Photo: Marcin Konsek / Wikimedia Commons",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "stb-1010": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Chinatown_Heritage_Centre%2C_Singapore.jpg/500px-Chinatown_Heritage_Centre%2C_Singapore.jpg",
+    "photoAlt": "Chinatown Heritage Centre, Singapore",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Chinatown_Heritage_Centre,_Singapore.jpg",
+    "photoCredit": "Ralff Nestor Nacor",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "stb-1011": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Singapore_Tempel_Thian_Hock_Keng_1.jpg/500px-Singapore_Tempel_Thian_Hock_Keng_1.jpg",
+    "photoAlt": "Thian Hock Keng Temple, Singapore",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Singapore_Tempel_Thian_Hock_Keng_1.jpg",
+    "photoCredit": "Zairon",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "stb-1014": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Capitol_Building%2C_Jan_06.JPG/500px-Capitol_Building%2C_Jan_06.JPG",
+    "photoAlt": "Capitol Building Singapore",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Capitol_Building,_Jan_06.JPG",
+    "photoCredit": "Sengkang",
+    "photoLicense": "Copyrighted free use",
+    "photoLicenseUrl": "https://commons.wikimedia.org/wiki/File:Capitol_Building,_Jan_06.JPG"
+  },
+  "stb-1015": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/The_Esplanade_%E2%80%93_Theatres_on_the_Bay.jpg/500px-The_Esplanade_%E2%80%93_Theatres_on_the_Bay.jpg",
+    "photoAlt": "Esplanade Theatre",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:The_Esplanade_%E2%80%93_Theatres_on_the_Bay.jpg",
+    "photoCredit": "William Cho",
+    "photoLicense": "CC BY-SA 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "stb-1017": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/The_Interlace%2C_Singapore.jpg/500px-The_Interlace%2C_Singapore.jpg",
+    "photoAlt": "The Interlace",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:The_Interlace,_Singapore.jpg",
+    "photoCredit": "Mike Cartmell from Singapore, Singapore",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "stb-1018": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Hotel_Park_Royal_on_Pickering_from_Hong_Lim_Park_in_Singapore.jpg/500px-Hotel_Park_Royal_on_Pickering_from_Hong_Lim_Park_in_Singapore.jpg",
+    "photoAlt": "PARKROYAL on Pickering",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Hotel_Park_Royal_on_Pickering_from_Hong_Lim_Park_in_Singapore.jpg",
+    "photoCredit": "Basile Morin",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "stb-1020": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Former_Supreme_Court_Building%2C_January_2024.jpg/500px-Former_Supreme_Court_Building%2C_January_2024.jpg",
+    "photoAlt": "Old Supreme Court Singapore",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Former_Supreme_Court_Building,_January_2024.jpg",
+    "photoCredit": "GoAheadFan95",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "stb-1022": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Lau_Pa_Sat_Singapore_2.jpg/500px-Lau_Pa_Sat_Singapore_2.jpg",
+    "photoAlt": "Lau Pa Sat Singapore",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Lau_Pa_Sat_Singapore_2.jpg",
+    "photoCredit": "kallerna",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "stb-1023": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Malay_Heritage_Centre%2C_2012.jpg/500px-Malay_Heritage_Centre%2C_2012.jpg",
+    "photoAlt": "Malay Heritage Centre, Singapore",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Malay_Heritage_Centre,_2012.jpg",
+    "photoCredit": "Elisa.rolle",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "stb-1024": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Peranakan_Museum_%28Old_Tao_Nan_School%29%2C_August_2024.jpg/500px-Peranakan_Museum_%28Old_Tao_Nan_School%29%2C_August_2024.jpg",
+    "photoAlt": "Peranakan Museum Singapore: History & Culture",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Peranakan_Museum_(Old_Tao_Nan_School),_August_2024.jpg",
+    "photoCredit": "GoAheadFan95",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "stb-1025": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Wikimania_Singapore_2023_118.jpg/500px-Wikimania_Singapore_2023_118.jpg",
+    "photoAlt": "Raffles Singapore",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Wikimania_Singapore_2023_118.jpg",
+    "photoCredit": "Anthere",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "stb-1026": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Gillman_Barracks_today_%282017%29.jpg/500px-Gillman_Barracks_today_%282017%29.jpg",
+    "photoAlt": "Gillman Barracks – YourSingapore",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Gillman_Barracks_today_(2017).jpg",
+    "photoCredit": "Estherkhm",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "stb-1027": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/ArtScience_Museum%2C_Marina_Bay_Sands%2C_Singapore.jpg/500px-ArtScience_Museum%2C_Marina_Bay_Sands%2C_Singapore.jpg",
+    "photoAlt": "ArtScience Museum Singapore",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:ArtScience_Museum,_Marina_Bay_Sands,_Singapore.jpg",
+    "photoCredit": "Basile Morin",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "stb-1028": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/8QSamMain.jpg/500px-8QSamMain.jpg",
+    "photoAlt": "SAM at 8Q & Singapore Art Museum",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:8QSamMain.jpg",
+    "photoCredit": "Marcuslim at en.wikipedia",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "stb-1029": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Jamae_Mosque_gateway_01.jpg/500px-Jamae_Mosque_gateway_01.jpg",
+    "photoAlt": "Jamae Mosque (Masjid Chulia) Singapore",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Jamae_Mosque_gateway_01.jpg",
+    "photoCredit": "M. Adrian Jurhami",
+    "photoLicense": "CC BY 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "stb-1031": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Singapore_Flyer_20250903.jpg/500px-Singapore_Flyer_20250903.jpg",
+    "photoAlt": "Singapore Flyer",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Singapore_Flyer_20250903.jpg",
+    "photoCredit": "DvTor8303",
+    "photoLicense": "CC0",
+    "photoLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "stb-1032": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Marina_Bay_Sands_%28I%29.jpg/500px-Marina_Bay_Sands_%28I%29.jpg",
+    "photoAlt": "Marina Bay Sands®",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Marina_Bay_Sands_(I).jpg",
+    "photoCredit": "Supanut Arunoprayote",
+    "photoLicense": "CC BY 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "stb-1033": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Marina_Barrage_Closeup_300522.jpg/500px-Marina_Barrage_Closeup_300522.jpg",
+    "photoAlt": "Marina Barrage",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Marina_Barrage_Closeup_300522.jpg",
+    "photoCredit": "Bob Tan",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "stb-1034": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/HendersonWaves-Singapore-externalview-20090220.jpg/500px-HendersonWaves-Singapore-externalview-20090220.jpg",
+    "photoAlt": "Henderson Waves Bridge",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:HendersonWaves-Singapore-externalview-20090220.jpg",
+    "photoCredit": "Kok Leng Yeo from Singapore.",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "stb-1035": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Pinnacle%40Duxton%2C_Singapore_-_20100101.jpg/500px-Pinnacle%40Duxton%2C_Singapore_-_20100101.jpg",
+    "photoAlt": "Pinnacle@Duxton",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Pinnacle@Duxton,_Singapore_-_20100101.jpg",
+    "photoCredit": "Someformofhuman.",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "stb-1036": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Masjid_Hajjah_Fatimah%2C_full_exterior_view.jpg/500px-Masjid_Hajjah_Fatimah%2C_full_exterior_view.jpg",
+    "photoAlt": "Hajjah Fatimah Mosque",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Masjid_Hajjah_Fatimah,_full_exterior_view.jpg",
+    "photoCredit": "M. Adrian Jurhami",
+    "photoLicense": "CC BY 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "stb-1037": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/A_walk_in_Haw_Par_Villa_Singapore_%282025%29_-_img_15.jpg/500px-A_walk_in_Haw_Par_Villa_Singapore_%282025%29_-_img_15.jpg",
+    "photoAlt": "Haw Par Villa: Singapore Theme Park",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:A_walk_in_Haw_Par_Villa_Singapore_(2025)_-_img_15.jpg",
+    "photoCredit": "Chainwit.",
+    "photoLicense": "CC BY 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "stb-1038": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/NUS_Baba_House.jpg/500px-NUS_Baba_House.jpg",
+    "photoAlt": "NUS Baba House - Singapore Peranakan Architecture",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:NUS_Baba_House.jpg",
+    "photoCredit": "Franklin Heijnen",
+    "photoLicense": "CC BY-SA 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "stb-1040": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Chinese_Heritage_Centre%2C_Nanyang_Technological_University%2C_2026.jpg/500px-Chinese_Heritage_Centre%2C_Nanyang_Technological_University%2C_2026.jpg",
+    "photoAlt": "Chinese Heritage Centre, Singapore",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Chinese_Heritage_Centre,_Nanyang_Technological_University,_2026.jpg",
+    "photoCredit": "Wang Qialun",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "stb-1041": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Kampong_Glam_aerial_shot_-_20250628_-_RSKY.jpg/500px-Kampong_Glam_aerial_shot_-_20250628_-_RSKY.jpg",
+    "photoAlt": "Kampong Glam & Malay Culture in Singapore",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Kampong_Glam_aerial_shot_-_20250628_-_RSKY.jpg",
+    "photoCredit": "Robert Sim",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "stb-1043": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/The_Substation%2C_Jan_06.JPG/500px-The_Substation%2C_Jan_06.JPG",
+    "photoAlt": "The Substation, Singapore Contemporary Art Centre",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:The_Substation,_Jan_06.JPG",
+    "photoCredit": "Sengkang",
+    "photoLicense": "Copyrighted free use",
+    "photoLicenseUrl": "https://commons.wikimedia.org/wiki/File:The_Substation,_Jan_06.JPG"
+  },
+  "stb-1045": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Singapore_Art_Museum_-_20131211.jpg/500px-Singapore_Art_Museum_-_20131211.jpg",
+    "photoAlt": "Singapore Art Museum",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Singapore_Art_Museum_-_20131211.jpg",
+    "photoCredit": "ProjectManhattan.",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "stb-1046": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/The_Esplanade_%E2%80%93_Theatres_on_the_Bay.jpg/500px-The_Esplanade_%E2%80%93_Theatres_on_the_Bay.jpg",
+    "photoAlt": "Esplanade Theatres on the Bay",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:The_Esplanade_%E2%80%93_Theatres_on_the_Bay.jpg",
+    "photoCredit": "William Cho",
+    "photoLicense": "CC BY-SA 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "stb-1047": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/National_Design_Centre%2C_Singapore.jpg/500px-National_Design_Centre%2C_Singapore.jpg",
+    "photoAlt": "National Design Centre, Singapore",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:National_Design_Centre,_Singapore.jpg",
+    "photoCredit": "ScribblingGeek",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "stb-1048": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Victoria_Theatre_and_Victoria_Concert_Hall%2C_with_54m_high_Clock_Tower.jpg/500px-Victoria_Theatre_and_Victoria_Concert_Hall%2C_with_54m_high_Clock_Tower.jpg",
+    "photoAlt": "Victoria Theatre Singapore",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Victoria_Theatre_and_Victoria_Concert_Hall,_with_54m_high_Clock_Tower.jpg",
+    "photoCredit": "TTangMonuments",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "stb-1049": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/University_Cultural_Center%2C_NUS%2C_February_2020.jpg/500px-University_Cultural_Center%2C_NUS%2C_February_2020.jpg",
+    "photoAlt": "NUS University Museum, Singapore",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:University_Cultural_Center,_NUS,_February_2020.jpg",
+    "photoCredit": "Joshua Rommel Hayag Vargas",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "stb-1050": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Sun_Yat_Sen_Nanyang_Memorial_Hall_5%2C_Aug_06.JPG/500px-Sun_Yat_Sen_Nanyang_Memorial_Hall_5%2C_Aug_06.JPG",
+    "photoAlt": "Sun Yat Sen Memorial Hall",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Sun_Yat_Sen_Nanyang_Memorial_Hall_5,_Aug_06.JPG",
+    "photoCredit": "Sengkang",
+    "photoLicense": "Copyrighted free use",
+    "photoLicenseUrl": "https://commons.wikimedia.org/wiki/File:Sun_Yat_Sen_Nanyang_Memorial_Hall_5,_Aug_06.JPG"
+  },
+  "stb-1051": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Empress_Place_Building_2023-03-22.jpg/500px-Empress_Place_Building_2023-03-22.jpg",
+    "photoAlt": "Asian Civilisations Museum & Singapore Museum",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Empress_Place_Building_2023-03-22.jpg",
+    "photoCredit": "Alexey Komarov",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "stb-1052": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/National_Museum_Singapore.jpg/500px-National_Museum_Singapore.jpg",
+    "photoAlt": "National Museum of Singapore",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:National_Museum_Singapore.jpg",
+    "photoCredit": "© ProjectManhattan / Wikimedia Commons / CC-BY-SA-3.0",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "stb-1053": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Japanese_Cemetery_Park.jpg/500px-Japanese_Cemetery_Park.jpg",
+    "photoAlt": "The Japanese Cemetery Park",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Japanese_Cemetery_Park.jpg",
+    "photoCredit": "ProjectManhattan",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "stb-1054": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Dalhousie_Obelisk_2%2C_Jan_06.JPG/500px-Dalhousie_Obelisk_2%2C_Jan_06.JPG",
+    "photoAlt": "Dalhousie Obelisk, a Singapore Landmark",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Dalhousie_Obelisk_2,_Jan_06.JPG",
+    "photoCredit": "Sengkang",
+    "photoLicense": "Copyrighted free use",
+    "photoLicenseUrl": "https://commons.wikimedia.org/wiki/File:Dalhousie_Obelisk_2,_Jan_06.JPG"
+  },
+  "stb-1055": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Statue_of_Sir_Stamford_Raffles_at_his_historic_landing_site_in_1819.jpg/500px-Statue_of_Sir_Stamford_Raffles_at_his_historic_landing_site_in_1819.jpg",
+    "photoAlt": "Raffles Statue – Sir Stamford Raffles Landing Site",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Statue_of_Sir_Stamford_Raffles_at_his_historic_landing_site_in_1819.jpg",
+    "photoCredit": "Birbirby",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "stb-1056": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Singapore_Philatelic_Museum%2C_2012.jpg/500px-Singapore_Philatelic_Museum%2C_2012.jpg",
+    "photoAlt": "Singapore Philatelic Museum",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Singapore_Philatelic_Museum,_2012.jpg",
+    "photoCredit": "Elisa.rolle",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "stb-1057": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Former_Ford_Factory%2C_2025_%283%29.jpg/500px-Former_Ford_Factory%2C_2025_%283%29.jpg",
+    "photoAlt": "Old Ford Factory Singapore Museum",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Former_Ford_Factory,_2025_(3).jpg",
+    "photoCredit": "Actuall7",
+    "photoLicense": "CC BY 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "stb-1059": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Singapore_City_Gallery_%22Central_Area_Model%22_%282025%29_-_img_01.jpg/500px-Singapore_City_Gallery_%22Central_Area_Model%22_%282025%29_-_img_01.jpg",
+    "photoAlt": "Singapore City Gallery",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Singapore_City_Gallery_%22Central_Area_Model%22_(2025)_-_img_01.jpg",
+    "photoCredit": "Chainwit.",
+    "photoLicense": "CC BY 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "stb-1060": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Changi_Museum.jpg/500px-Changi_Museum.jpg",
+    "photoAlt": "Changi Museum Singapore",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Changi_Museum.jpg",
+    "photoCredit": "Aldwinteo at English Wikipedia",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "stb-1061": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/MINT_Museum_of_Toys_in_Singapore.jpg/500px-MINT_Museum_of_Toys_in_Singapore.jpg",
+    "photoAlt": "MINT Museum of Toys Singapore & Toy Museum",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:MINT_Museum_of_Toys_in_Singapore.jpg",
+    "photoCredit": "Sundaymarket38",
+    "photoLicense": "CC0",
+    "photoLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "stb-1062": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Lim_Bo_Seng_Memorial_2%2C_Aug_06.JPG/500px-Lim_Bo_Seng_Memorial_2%2C_Aug_06.JPG",
+    "photoAlt": "Lim Bo Seng Memorial",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Lim_Bo_Seng_Memorial_2,_Aug_06.JPG",
+    "photoCredit": "Sengkang",
+    "photoLicense": "Copyrighted free use",
+    "photoLicenseUrl": "https://commons.wikimedia.org/wiki/File:Lim_Bo_Seng_Memorial_2,_Aug_06.JPG"
+  },
+  "stb-1063": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Kranji_War_Memorial_Singapore_Panorama.JPG/500px-Kranji_War_Memorial_Singapore_Panorama.JPG",
+    "photoAlt": "Kranji War Memorial Landmark in Singapore",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Kranji_War_Memorial_Singapore_Panorama.JPG",
+    "photoCredit": "Banej",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "stb-1064": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Former_Indian_National_Army_Monument.JPG/500px-Former_Indian_National_Army_Monument.JPG",
+    "photoAlt": "Indian National Army (INA) Monument in Singapore",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Former_Indian_National_Army_Monument.JPG",
+    "photoCredit": "Terence Ong",
+    "photoLicense": "CC BY 2.5",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.5"
+  },
+  "stb-1065": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/ReflectionsatBukitChandu-Singapore-20070809.jpg/500px-ReflectionsatBukitChandu-Singapore-20070809.jpg",
+    "photoAlt": "Reflections at Bukit Chandu: Singapore War Memorial",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:ReflectionsatBukitChandu-Singapore-20070809.jpg",
+    "photoCredit": "Aldwinteo at en.wikipedia",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "stb-1066": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Singapore_The-Cenotaph-01.jpg/500px-Singapore_The-Cenotaph-01.jpg",
+    "photoAlt": "The Cenotaph - a Singapore War Memorial Landmark",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Singapore_The-Cenotaph-01.jpg",
+    "photoCredit": "Photo by CEphoto, Uwe Aranas or alternatively © CEphoto, Uwe Aranas",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "stb-1067": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Civilian_War_Memorial_2019.jpg/500px-Civilian_War_Memorial_2019.jpg",
+    "photoAlt": "The Civilian War Memorial park in Singapore",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Civilian_War_Memorial_2019.jpg",
+    "photoCredit": "Deoma12",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "stb-1068": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Sri_Veerama_Kaliamman_Temple%2C_Sep_06.JPG/500px-Sri_Veerama_Kaliamman_Temple%2C_Sep_06.JPG",
+    "photoAlt": "Sri Veeramakaliamman Temple: Hindu Temple in Singapore",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Sri_Veerama_Kaliamman_Temple,_Sep_06.JPG",
+    "photoCredit": "Sengkang",
+    "photoLicense": "Copyrighted free use",
+    "photoLicenseUrl": "https://commons.wikimedia.org/wiki/File:Sri_Veerama_Kaliamman_Temple,_Sep_06.JPG"
+  },
+  "stb-1069": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Maghain_Aboth_Synagogue.jpg/500px-Maghain_Aboth_Synagogue.jpg",
+    "photoAlt": "Maghain Aboth Synagogue",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Maghain_Aboth_Synagogue.jpg",
+    "photoCredit": "Gaurav.",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "stb-961": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Universal_Studios_Singapore_Gate.jpg/500px-Universal_Studios_Singapore_Gate.jpg",
+    "photoAlt": "Universal Studios Singapore™ Theme Park",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Universal_Studios_Singapore_Gate.jpg",
+    "photoCredit": "ashleyt",
+    "photoLicense": "CC BY-SA 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "stb-962": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Entrance_to_Science_Centre_Singapore%2C_2025.jpg/500px-Entrance_to_Science_Centre_Singapore%2C_2025.jpg",
+    "photoAlt": "Singapore Science Centre",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Entrance_to_Science_Centre_Singapore,_2025.jpg",
+    "photoCredit": "Actuall7",
+    "photoLicense": "CC BY 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "stb-963": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Fuk_Tak_Chi_Museum_2%2C_Jan_06.JPG/500px-Fuk_Tak_Chi_Museum_2%2C_Jan_06.JPG",
+    "photoAlt": "Fuk Tak Chi Museum & Places of Interest",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Fuk_Tak_Chi_Museum_2,_Jan_06.JPG",
+    "photoCredit": "Sengkang",
+    "photoLicense": "Copyrighted free use",
+    "photoLicenseUrl": "https://commons.wikimedia.org/wiki/File:Fuk_Tak_Chi_Museum_2,_Jan_06.JPG"
+  },
+  "stb-965": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Chinese_Garden.JPG/500px-Chinese_Garden.JPG",
+    "photoAlt": "Chinese Garden Singapore",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Chinese_Garden.JPG",
+    "photoCredit": "Brhb25",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "stb-966": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/%28SGP-Singapore%29_East_Coast_Park_Zone_B_2026-01-25.jpg/500px-%28SGP-Singapore%29_East_Coast_Park_Zone_B_2026-01-25.jpg",
+    "photoAlt": "East Coast Park Singapore",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_East_Coast_Park_Zone_B_2026-01-25.jpg",
+    "photoCredit": "S5A-0043",
+    "photoLicense": "CC BY 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "stb-967": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Fort_Canning_Park_09-11-2023%281%29.jpg/500px-Fort_Canning_Park_09-11-2023%281%29.jpg",
+    "photoAlt": "Fort Canning Park",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Fort_Canning_Park_09-11-2023(1).jpg",
+    "photoCredit": "LN9267",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "stb-968": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Aerial_perspective_of_Kusu_Island%2C_Singapore._Shot_in_2016.jpg/500px-Aerial_perspective_of_Kusu_Island%2C_Singapore._Shot_in_2016.jpg",
+    "photoAlt": "Kusu Island, Singapore",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Aerial_perspective_of_Kusu_Island,_Singapore._Shot_in_2016.jpg",
+    "photoCredit": "Bob Tan",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "stb-969": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Jurong_Bird_Park_2014.jpg/500px-Jurong_Bird_Park_2014.jpg",
+    "photoAlt": "Jurong Bird Park, Singapore: Attractions & Things to Do",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Jurong_Bird_Park_2014.jpg",
+    "photoCredit": "aamanatullah",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "stb-970": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Silver_Garden_HortPark_Singapore.jpg/500px-Silver_Garden_HortPark_Singapore.jpg",
+    "photoAlt": "HortPark",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Silver_Garden_HortPark_Singapore.jpg",
+    "photoCredit": "kallerna",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "stb-971": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Adventure_Cove_Waterpark_in_Sentosa%2C_Singapore.jpg/500px-Adventure_Cove_Waterpark_in_Sentosa%2C_Singapore.jpg",
+    "photoAlt": "Adventure Cove Waterpark™ Singapore",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Adventure_Cove_Waterpark_in_Sentosa,_Singapore.jpg",
+    "photoCredit": "Haopee G.",
+    "photoLicense": "CC BY-SA 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "stb-972": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/City_Campus_of_LASALLE_College_of_the_Arts%2C_Singapore_-_20080620.jpg/500px-City_Campus_of_LASALLE_College_of_the_Arts%2C_Singapore_-_20080620.jpg",
+    "photoAlt": "Lasalle College of the Arts",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:City_Campus_of_LASALLE_College_of_the_Arts,_Singapore_-_20080620.jpg",
+    "photoCredit": "Mithril Cloud at en.wikipedia",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "stb-973": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/A_water_taxi_at_Singapore_River.jpg/500px-A_water_taxi_at_Singapore_River.jpg",
+    "photoAlt": "Singapore River: History & Culture Tours",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:A_water_taxi_at_Singapore_River.jpg",
+    "photoCredit": "Fabio Achilli",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "stb-974": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Joo_Chiat_Road%2C_Apr_06.JPG/500px-Joo_Chiat_Road%2C_Apr_06.JPG",
+    "photoAlt": "Joo Chiat/Katong: Singapore Peranakan Neighbourhood",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Joo_Chiat_Road,_Apr_06.JPG",
+    "photoCredit": "Sengkang",
+    "photoLicense": "Copyrighted free use",
+    "photoLicenseUrl": "https://commons.wikimedia.org/wiki/File:Joo_Chiat_Road,_Apr_06.JPG"
+  },
+  "stb-975": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/1_sentosa_aerial_2016.jpg/500px-1_sentosa_aerial_2016.jpg",
+    "photoAlt": "Sentosa Island, Singapore: Leisure & Attractions",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:1_sentosa_aerial_2016.jpg",
+    "photoCredit": "Chensiyuan",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "stb-976": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Aerial_perspective_of_Singapore%27s_Chinatown.jpg/500px-Aerial_perspective_of_Singapore%27s_Chinatown.jpg",
+    "photoAlt": "Chinatown Singapore: History & Culture",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Aerial_perspective_of_Singapore%27s_Chinatown.jpg",
+    "photoCredit": "Bob Tan",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "stb-977": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/BTRTM_as_seen_from_Maxwell_MRT_entrance_%282025%29_-_img_05.jpg/500px-BTRTM_as_seen_from_Maxwell_MRT_entrance_%282025%29_-_img_05.jpg",
+    "photoAlt": "Buddha Tooth Relic Temple & Museum in Singapore",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:BTRTM_as_seen_from_Maxwell_MRT_entrance_(2025)_-_img_05.jpg",
+    "photoCredit": "Chainwit.",
+    "photoLicense": "CC BY 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "stb-979": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Marina_Bay_Singapore-3499.jpg/500px-Marina_Bay_Singapore-3499.jpg",
+    "photoAlt": "Marina Bay Singapore: Attractions & Things to do",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Marina_Bay_Singapore-3499.jpg",
+    "photoCredit": "Bijay Chaurasia",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "stb-980": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Marina_Bay_Sands_%28I%29.jpg/500px-Marina_Bay_Sands_%28I%29.jpg",
+    "photoAlt": "Marina Bay Sands, Singapore",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Marina_Bay_Sands_(I).jpg",
+    "photoCredit": "Supanut Arunoprayote",
+    "photoLicense": "CC BY 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "stb-981": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Chek_Jawa%2C_Singapore_%283940295137%29.jpg/500px-Chek_Jawa%2C_Singapore_%283940295137%29.jpg",
+    "photoAlt": "Chek Jawa",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Chek_Jawa,_Singapore_(3940295137).jpg",
+    "photoCredit": "William Cho",
+    "photoLicense": "CC BY-SA 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "stb-983": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Marina_Bay_Sands_%28I%29.jpg/500px-Marina_Bay_Sands_%28I%29.jpg",
+    "photoAlt": "Marina Bay Sands® SkyPark",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Marina_Bay_Sands_(I).jpg",
+    "photoCredit": "Supanut Arunoprayote",
+    "photoLicense": "CC BY 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "stb-984": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Resorts_World_Sentosa_viewed_from_the_Singapore_Cruise_Centre_-_20130311.jpg/500px-Resorts_World_Sentosa_viewed_from_the_Singapore_Cruise_Centre_-_20130311.jpg",
+    "photoAlt": "Resorts World Sentosa, Singapore",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Resorts_World_Sentosa_viewed_from_the_Singapore_Cruise_Centre_-_20130311.jpg",
+    "photoCredit": "Balou46.",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "stb-986": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Sungei_Buloh_Wetland_Reserve_Banner.JPG/500px-Sungei_Buloh_Wetland_Reserve_Banner.JPG",
+    "photoAlt": "Sungei Buloh",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Sungei_Buloh_Wetland_Reserve_Banner.JPG",
+    "photoCredit": "Thaejas",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "stb-987": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/SEA_aquarium_Singapore.jpg/500px-SEA_aquarium_Singapore.jpg",
+    "photoAlt": "S.E.A. Aquarium",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:SEA_aquarium_Singapore.jpg",
+    "photoCredit": "ProjectManhattan",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "stb-988": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Symphony_Lake%2C_Singapore_Botanic_Gardens_-_20041025.jpg/500px-Symphony_Lake%2C_Singapore_Botanic_Gardens_-_20041025.jpg",
+    "photoAlt": "Singapore Botanic Gardens",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Symphony_Lake,_Singapore_Botanic_Gardens_-_20041025.jpg",
+    "photoCredit": "Velela",
+    "photoLicense": "Public domain",
+    "photoLicenseUrl": "https://commons.wikimedia.org/wiki/File:Symphony_Lake,_Singapore_Botanic_Gardens_-_20041025.jpg"
+  },
+  "stb-989": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Singapore_Zoo_entrance-15Feb2010.jpg/500px-Singapore_Zoo_entrance-15Feb2010.jpg",
+    "photoAlt": "Singapore Zoo: Attractions & Things to Do",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Singapore_Zoo_entrance-15Feb2010.jpg",
+    "photoCredit": "Drew",
+    "photoLicense": "CC BY 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "stb-990": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Entrance_of_River_Safari%2C_Singapore.jpg/500px-Entrance_of_River_Safari%2C_Singapore.jpg",
+    "photoAlt": "River Safari Singapore",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Entrance_of_River_Safari,_Singapore.jpg",
+    "photoCredit": "aamanatullah",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "stb-991": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Singapore_cable_car_Mount_Faber_1.jpg/500px-Singapore_cable_car_Mount_Faber_1.jpg",
+    "photoAlt": "Cable Car Singapore & Mount Faber",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Singapore_cable_car_Mount_Faber_1.jpg",
+    "photoCredit": "kallerna",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "stb-992": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Entrance_of_Night_Safari%2C_Singapore%2C_2012.jpg/500px-Entrance_of_Night_Safari%2C_Singapore%2C_2012.jpg",
+    "photoAlt": "Night Safari, Singapore",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Entrance_of_Night_Safari,_Singapore,_2012.jpg",
+    "photoCredit": "Allie Caulfield",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "stb-993": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Ubin_Quarry_01.jpg/500px-Ubin_Quarry_01.jpg",
+    "photoAlt": "Ubin Quarry on Pulau Ubin",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Ubin_Quarry_01.jpg",
+    "photoCredit": "Huaiwei",
+    "photoLicense": "CC BY-SA 2.5",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+  },
+  "stb-994": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Little_India_%284048444495%29.jpg/500px-Little_India_%284048444495%29.jpg",
+    "photoAlt": "Little India Singapore: History & Culture",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Little_India_(4048444495).jpg",
+    "photoCredit": "KimonBerlin",
+    "photoLicense": "CC BY-SA 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "stb-995": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Presenting..._the_real_ION_%288200217734%29.jpg/500px-Presenting..._the_real_ION_%288200217734%29.jpg",
+    "photoAlt": "Orchard Road, Singapore: Asia's Most Famous Shopping Street",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Presenting..._the_real_ION_(8200217734).jpg",
+    "photoCredit": "Erwin Soo from Singapore, Singapore",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "stb-996": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/MacRitchie_Reservoir.jpg/500px-MacRitchie_Reservoir.jpg",
+    "photoAlt": "Boardwalk and pavilion at MacRitchie Reservoir",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:MacRitchie_Reservoir.jpg",
+    "photoCredit": "Calvin Teo",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "stb-997": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore_-_20120712-02.jpg/500px-Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore_-_20120712-02.jpg",
+    "photoAlt": "Gardens by the Bay",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Supertree_Grove,_Gardens_by_the_Bay,_Singapore_-_20120712-02.jpg",
+    "photoCredit": "Shiny Things.",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "stb-998": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Aerial_view_of_the_Civic_District%2C_Singapore_-_20110224.jpg/500px-Aerial_view_of_the_Civic_District%2C_Singapore_-_20110224.jpg",
+    "photoAlt": "Civic District, Singapore",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Civic_District,_Singapore_-_20110224.jpg",
+    "photoCredit": "William Cho.",
+    "photoLicense": "CC BY-SA 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "stb-999": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/HarbourFront_Centre_2%2C_Aug_06.JPG/500px-HarbourFront_Centre_2%2C_Aug_06.JPG",
+    "photoAlt": "HarbourFront, Singapore",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:HarbourFront_Centre_2,_Aug_06.JPG",
+    "photoCredit": "Sengkang",
+    "photoLicense": "Copyrighted free use",
+    "photoLicenseUrl": "https://commons.wikimedia.org/wiki/File:HarbourFront_Centre_2,_Aug_06.JPG"
+  }
+}
