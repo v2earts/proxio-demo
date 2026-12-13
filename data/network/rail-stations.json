@@ -1,0 +1,1453 @@
+{
+  "fetchedAt": "2026-12-13T20:54:20+00:00",
+  "stations": {
+    "mrt-jurong-east": [
+      {
+        "code": "EW24",
+        "name": "East-West Line",
+        "color": "#189E4A"
+      },
+      {
+        "code": "NS1",
+        "name": "North-South Line",
+        "color": "#D62821"
+      }
+    ],
+    "mrt-bukit-batok": [
+      {
+        "code": "NS2",
+        "name": "North-South Line",
+        "color": "#D62821"
+      }
+    ],
+    "mrt-bukit-gombak": [
+      {
+        "code": "NS3",
+        "name": "North-South Line",
+        "color": "#D62821"
+      }
+    ],
+    "mrt-choa-chu-kang": [
+      {
+        "code": "BP1",
+        "name": "Bukit Panjang LRT",
+        "color": "#6E8270"
+      },
+      {
+        "code": "NS4",
+        "name": "North-South Line",
+        "color": "#D62821"
+      }
+    ],
+    "mrt-yew-tee": [
+      {
+        "code": "NS5",
+        "name": "North-South Line",
+        "color": "#D62821"
+      }
+    ],
+    "mrt-kranji": [
+      {
+        "code": "NS7",
+        "name": "North-South Line",
+        "color": "#D62821"
+      }
+    ],
+    "mrt-marsiling": [
+      {
+        "code": "NS8",
+        "name": "North-South Line",
+        "color": "#D62821"
+      }
+    ],
+    "mrt-woodlands": [
+      {
+        "code": "NS9",
+        "name": "North-South Line",
+        "color": "#D62821"
+      },
+      {
+        "code": "TE2",
+        "name": "Thomson-East Coast Line",
+        "color": "#9D5A25"
+      }
+    ],
+    "mrt-admiralty": [
+      {
+        "code": "NS10",
+        "name": "North-South Line",
+        "color": "#D62821"
+      }
+    ],
+    "mrt-sembawang": [
+      {
+        "code": "NS11",
+        "name": "North-South Line",
+        "color": "#D62821"
+      }
+    ],
+    "mrt-canberra": [
+      {
+        "code": "NS12",
+        "name": "North-South Line",
+        "color": "#D62821"
+      }
+    ],
+    "mrt-yishun": [
+      {
+        "code": "NS13",
+        "name": "North-South Line",
+        "color": "#D62821"
+      }
+    ],
+    "mrt-khatib": [
+      {
+        "code": "NS14",
+        "name": "North-South Line",
+        "color": "#D62821"
+      }
+    ],
+    "mrt-yio-chu-kang": [
+      {
+        "code": "NS15",
+        "name": "North-South Line",
+        "color": "#D62821"
+      }
+    ],
+    "mrt-ang-mo-kio": [
+      {
+        "code": "NS16",
+        "name": "North-South Line",
+        "color": "#D62821"
+      }
+    ],
+    "mrt-bishan": [
+      {
+        "code": "CC15",
+        "name": "Circle Line",
+        "color": "#F2AD27"
+      },
+      {
+        "code": "NS17",
+        "name": "North-South Line",
+        "color": "#D62821"
+      }
+    ],
+    "mrt-braddell": [
+      {
+        "code": "NS18",
+        "name": "North-South Line",
+        "color": "#D62821"
+      }
+    ],
+    "mrt-toa-payoh": [
+      {
+        "code": "NS19",
+        "name": "North-South Line",
+        "color": "#D62821"
+      }
+    ],
+    "mrt-novena": [
+      {
+        "code": "NS20",
+        "name": "North-South Line",
+        "color": "#D62821"
+      }
+    ],
+    "mrt-newton": [
+      {
+        "code": "DT11",
+        "name": "Downtown Line",
+        "color": "#0354A6"
+      },
+      {
+        "code": "NS21",
+        "name": "North-South Line",
+        "color": "#D62821"
+      }
+    ],
+    "mrt-orchard": [
+      {
+        "code": "NS22",
+        "name": "North-South Line",
+        "color": "#D62821"
+      },
+      {
+        "code": "TE14",
+        "name": "Thomson-East Coast Line",
+        "color": "#9D5A25"
+      }
+    ],
+    "mrt-somerset": [
+      {
+        "code": "NS23",
+        "name": "North-South Line",
+        "color": "#D62821"
+      }
+    ],
+    "mrt-dhoby-ghaut": [
+      {
+        "code": "CC1",
+        "name": "Circle Line",
+        "color": "#F2AD27"
+      },
+      {
+        "code": "NE6",
+        "name": "North-East Line",
+        "color": "#844184"
+      },
+      {
+        "code": "NS24",
+        "name": "North-South Line",
+        "color": "#D62821"
+      }
+    ],
+    "mrt-city-hall": [
+      {
+        "code": "EW13",
+        "name": "East-West Line",
+        "color": "#189E4A"
+      },
+      {
+        "code": "NS25",
+        "name": "North-South Line",
+        "color": "#D62821"
+      }
+    ],
+    "mrt-raffles-place": [
+      {
+        "code": "EW14",
+        "name": "East-West Line",
+        "color": "#189E4A"
+      },
+      {
+        "code": "NS26",
+        "name": "North-South Line",
+        "color": "#D62821"
+      }
+    ],
+    "mrt-marina-bay": [
+      {
+        "code": "CC33",
+        "name": "Circle Line",
+        "color": "#F2AD27"
+      },
+      {
+        "code": "NS27",
+        "name": "North-South Line",
+        "color": "#D62821"
+      },
+      {
+        "code": "TE20",
+        "name": "Thomson-East Coast Line",
+        "color": "#9D5A25"
+      }
+    ],
+    "mrt-marina-south-pier": [
+      {
+        "code": "NS28",
+        "name": "North-South Line",
+        "color": "#D62821"
+      }
+    ],
+    "mrt-pasir-ris": [
+      {
+        "code": "EW1",
+        "name": "East-West Line",
+        "color": "#189E4A"
+      }
+    ],
+    "mrt-tampines": [
+      {
+        "code": "DT32",
+        "name": "Downtown Line",
+        "color": "#0354A6"
+      },
+      {
+        "code": "EW2",
+        "name": "East-West Line",
+        "color": "#189E4A"
+      }
+    ],
+    "mrt-simei": [
+      {
+        "code": "EW3",
+        "name": "East-West Line",
+        "color": "#189E4A"
+      }
+    ],
+    "mrt-tanah-merah": [
+      {
+        "code": "EW4",
+        "name": "East-West Line",
+        "color": "#189E4A"
+      }
+    ],
+    "mrt-bedok": [
+      {
+        "code": "EW5",
+        "name": "East-West Line",
+        "color": "#189E4A"
+      }
+    ],
+    "mrt-kembangan": [
+      {
+        "code": "EW6",
+        "name": "East-West Line",
+        "color": "#189E4A"
+      }
+    ],
+    "mrt-eunos": [
+      {
+        "code": "EW7",
+        "name": "East-West Line",
+        "color": "#189E4A"
+      }
+    ],
+    "mrt-paya-lebar": [
+      {
+        "code": "CC9",
+        "name": "Circle Line",
+        "color": "#F2AD27"
+      },
+      {
+        "code": "EW8",
+        "name": "East-West Line",
+        "color": "#189E4A"
+      }
+    ],
+    "mrt-aljunied": [
+      {
+        "code": "EW9",
+        "name": "East-West Line",
+        "color": "#189E4A"
+      }
+    ],
+    "mrt-kallang": [
+      {
+        "code": "EW10",
+        "name": "East-West Line",
+        "color": "#189E4A"
+      }
+    ],
+    "mrt-lavender": [
+      {
+        "code": "EW11",
+        "name": "East-West Line",
+        "color": "#189E4A"
+      }
+    ],
+    "mrt-bugis": [
+      {
+        "code": "DT14",
+        "name": "Downtown Line",
+        "color": "#0354A6"
+      },
+      {
+        "code": "EW12",
+        "name": "East-West Line",
+        "color": "#189E4A"
+      }
+    ],
+    "mrt-tanjong-pagar": [
+      {
+        "code": "EW15",
+        "name": "East-West Line",
+        "color": "#189E4A"
+      }
+    ],
+    "mrt-outram-park": [
+      {
+        "code": "EW16",
+        "name": "East-West Line",
+        "color": "#189E4A"
+      },
+      {
+        "code": "NE3",
+        "name": "North-East Line",
+        "color": "#844184"
+      },
+      {
+        "code": "TE17",
+        "name": "Thomson-East Coast Line",
+        "color": "#9D5A25"
+      }
+    ],
+    "mrt-tiong-bahru": [
+      {
+        "code": "EW17",
+        "name": "East-West Line",
+        "color": "#189E4A"
+      }
+    ],
+    "mrt-redhill": [
+      {
+        "code": "EW18",
+        "name": "East-West Line",
+        "color": "#189E4A"
+      }
+    ],
+    "mrt-queenstown": [
+      {
+        "code": "EW19",
+        "name": "East-West Line",
+        "color": "#189E4A"
+      }
+    ],
+    "mrt-commonwealth": [
+      {
+        "code": "EW20",
+        "name": "East-West Line",
+        "color": "#189E4A"
+      }
+    ],
+    "mrt-buona-vista": [
+      {
+        "code": "CC22",
+        "name": "Circle Line",
+        "color": "#F2AD27"
+      },
+      {
+        "code": "EW21",
+        "name": "East-West Line",
+        "color": "#189E4A"
+      }
+    ],
+    "mrt-dover": [
+      {
+        "code": "EW22",
+        "name": "East-West Line",
+        "color": "#189E4A"
+      }
+    ],
+    "mrt-clementi": [
+      {
+        "code": "EW23",
+        "name": "East-West Line",
+        "color": "#189E4A"
+      }
+    ],
+    "mrt-chinese-garden": [
+      {
+        "code": "EW25",
+        "name": "East-West Line",
+        "color": "#189E4A"
+      }
+    ],
+    "mrt-lakeside": [
+      {
+        "code": "EW26",
+        "name": "East-West Line",
+        "color": "#189E4A"
+      }
+    ],
+    "mrt-boon-lay": [
+      {
+        "code": "EW27",
+        "name": "East-West Line",
+        "color": "#189E4A"
+      }
+    ],
+    "mrt-pioneer": [
+      {
+        "code": "EW28",
+        "name": "East-West Line",
+        "color": "#189E4A"
+      }
+    ],
+    "mrt-joo-koon": [
+      {
+        "code": "EW29",
+        "name": "East-West Line",
+        "color": "#189E4A"
+      }
+    ],
+    "mrt-gul-circle": [
+      {
+        "code": "EW30",
+        "name": "East-West Line",
+        "color": "#189E4A"
+      }
+    ],
+    "mrt-tuas-crescent": [
+      {
+        "code": "EW31",
+        "name": "East-West Line",
+        "color": "#189E4A"
+      }
+    ],
+    "mrt-tuas-west-road": [
+      {
+        "code": "EW32",
+        "name": "East-West Line",
+        "color": "#189E4A"
+      }
+    ],
+    "mrt-tuas-link": [
+      {
+        "code": "EW33",
+        "name": "East-West Line",
+        "color": "#189E4A"
+      }
+    ],
+    "mrt-expo": [
+      {
+        "code": "CG1",
+        "name": "East-West Line",
+        "color": "#189E4A"
+      },
+      {
+        "code": "DT35",
+        "name": "Downtown Line",
+        "color": "#0354A6"
+      }
+    ],
+    "mrt-changi-airport": [
+      {
+        "code": "CG2",
+        "name": "East-West Line",
+        "color": "#189E4A"
+      }
+    ],
+    "mrt-harbourfront": [
+      {
+        "code": "CC29",
+        "name": "Circle Line",
+        "color": "#F2AD27"
+      },
+      {
+        "code": "NE1",
+        "name": "North-East Line",
+        "color": "#844184"
+      }
+    ],
+    "mrt-chinatown": [
+      {
+        "code": "DT19",
+        "name": "Downtown Line",
+        "color": "#0354A6"
+      },
+      {
+        "code": "NE4",
+        "name": "North-East Line",
+        "color": "#844184"
+      }
+    ],
+    "mrt-clarke-quay": [
+      {
+        "code": "NE5",
+        "name": "North-East Line",
+        "color": "#844184"
+      }
+    ],
+    "mrt-little-india": [
+      {
+        "code": "DT12",
+        "name": "Downtown Line",
+        "color": "#0354A6"
+      },
+      {
+        "code": "NE7",
+        "name": "North-East Line",
+        "color": "#844184"
+      }
+    ],
+    "mrt-farrer-park": [
+      {
+        "code": "NE8",
+        "name": "North-East Line",
+        "color": "#844184"
+      }
+    ],
+    "mrt-boon-keng": [
+      {
+        "code": "NE9",
+        "name": "North-East Line",
+        "color": "#844184"
+      }
+    ],
+    "mrt-potong-pasir": [
+      {
+        "code": "NE10",
+        "name": "North-East Line",
+        "color": "#844184"
+      }
+    ],
+    "mrt-woodleigh": [
+      {
+        "code": "NE11",
+        "name": "North-East Line",
+        "color": "#844184"
+      }
+    ],
+    "mrt-serangoon": [
+      {
+        "code": "CC13",
+        "name": "Circle Line",
+        "color": "#F2AD27"
+      },
+      {
+        "code": "NE12",
+        "name": "North-East Line",
+        "color": "#844184"
+      }
+    ],
+    "mrt-kovan": [
+      {
+        "code": "NE13",
+        "name": "North-East Line",
+        "color": "#844184"
+      }
+    ],
+    "mrt-hougang": [
+      {
+        "code": "NE14",
+        "name": "North-East Line",
+        "color": "#844184"
+      }
+    ],
+    "mrt-buangkok": [
+      {
+        "code": "NE15",
+        "name": "North-East Line",
+        "color": "#844184"
+      }
+    ],
+    "mrt-sengkang": [
+      {
+        "code": "NE16",
+        "name": "North-East Line",
+        "color": "#844184"
+      },
+      {
+        "code": "STC",
+        "name": "Sengkang LRT",
+        "color": "#6E8270"
+      }
+    ],
+    "mrt-punggol": [
+      {
+        "code": "NE17",
+        "name": "North-East Line",
+        "color": "#844184"
+      },
+      {
+        "code": "PTC",
+        "name": "Punggol LRT",
+        "color": "#6E8270"
+      }
+    ],
+    "mrt-punggol-coast": [
+      {
+        "code": "NE18",
+        "name": "North-East Line",
+        "color": "#844184"
+      }
+    ],
+    "mrt-bras-basah": [
+      {
+        "code": "CC2",
+        "name": "Circle Line",
+        "color": "#F2AD27"
+      }
+    ],
+    "mrt-esplanade": [
+      {
+        "code": "CC3",
+        "name": "Circle Line",
+        "color": "#F2AD27"
+      }
+    ],
+    "mrt-promenade": [
+      {
+        "code": "CC4",
+        "name": "Circle Line",
+        "color": "#F2AD27"
+      },
+      {
+        "code": "DT15",
+        "name": "Downtown Line",
+        "color": "#0354A6"
+      }
+    ],
+    "mrt-nicoll-highway": [
+      {
+        "code": "CC5",
+        "name": "Circle Line",
+        "color": "#F2AD27"
+      }
+    ],
+    "mrt-stadium": [
+      {
+        "code": "CC6",
+        "name": "Circle Line",
+        "color": "#F2AD27"
+      }
+    ],
+    "mrt-mountbatten": [
+      {
+        "code": "CC7",
+        "name": "Circle Line",
+        "color": "#F2AD27"
+      }
+    ],
+    "mrt-dakota": [
+      {
+        "code": "CC8",
+        "name": "Circle Line",
+        "color": "#F2AD27"
+      }
+    ],
+    "mrt-macpherson": [
+      {
+        "code": "CC10",
+        "name": "Circle Line",
+        "color": "#F2AD27"
+      },
+      {
+        "code": "DT26",
+        "name": "Downtown Line",
+        "color": "#0354A6"
+      }
+    ],
+    "mrt-tai-seng": [
+      {
+        "code": "CC11",
+        "name": "Circle Line",
+        "color": "#F2AD27"
+      }
+    ],
+    "mrt-bartley": [
+      {
+        "code": "CC12",
+        "name": "Circle Line",
+        "color": "#F2AD27"
+      }
+    ],
+    "mrt-lorong-chuan": [
+      {
+        "code": "CC14",
+        "name": "Circle Line",
+        "color": "#F2AD27"
+      }
+    ],
+    "mrt-marymount": [
+      {
+        "code": "CC16",
+        "name": "Circle Line",
+        "color": "#F2AD27"
+      }
+    ],
+    "mrt-caldecott": [
+      {
+        "code": "CC17",
+        "name": "Circle Line",
+        "color": "#F2AD27"
+      },
+      {
+        "code": "TE9",
+        "name": "Thomson-East Coast Line",
+        "color": "#9D5A25"
+      }
+    ],
+    "mrt-botanic-gardens": [
+      {
+        "code": "CC19",
+        "name": "Circle Line",
+        "color": "#F2AD27"
+      },
+      {
+        "code": "DT9",
+        "name": "Downtown Line",
+        "color": "#0354A6"
+      }
+    ],
+    "mrt-farrer-road": [
+      {
+        "code": "CC20",
+        "name": "Circle Line",
+        "color": "#F2AD27"
+      }
+    ],
+    "mrt-holland-village": [
+      {
+        "code": "CC21",
+        "name": "Circle Line",
+        "color": "#F2AD27"
+      }
+    ],
+    "mrt-one-north": [
+      {
+        "code": "CC23",
+        "name": "Circle Line",
+        "color": "#F2AD27"
+      }
+    ],
+    "mrt-kent-ridge": [
+      {
+        "code": "CC24",
+        "name": "Circle Line",
+        "color": "#F2AD27"
+      }
+    ],
+    "mrt-haw-par-villa": [
+      {
+        "code": "CC25",
+        "name": "Circle Line",
+        "color": "#F2AD27"
+      }
+    ],
+    "mrt-pasir-panjang": [
+      {
+        "code": "CC26",
+        "name": "Circle Line",
+        "color": "#F2AD27"
+      }
+    ],
+    "mrt-labrador-park": [
+      {
+        "code": "CC27",
+        "name": "Circle Line",
+        "color": "#F2AD27"
+      }
+    ],
+    "mrt-telok-blangah": [
+      {
+        "code": "CC28",
+        "name": "Circle Line",
+        "color": "#F2AD27"
+      }
+    ],
+    "mrt-keppel": [
+      {
+        "code": "CC30",
+        "name": "Circle Line",
+        "color": "#F2AD27"
+      }
+    ],
+    "mrt-cantonment": [
+      {
+        "code": "CC31",
+        "name": "Circle Line",
+        "color": "#F2AD27"
+      }
+    ],
+    "mrt-prince-edward-road": [
+      {
+        "code": "CC32",
+        "name": "Circle Line",
+        "color": "#F2AD27"
+      }
+    ],
+    "mrt-bayfront": [
+      {
+        "code": "CC34",
+        "name": "Circle Line",
+        "color": "#F2AD27"
+      },
+      {
+        "code": "DT16",
+        "name": "Downtown Line",
+        "color": "#0354A6"
+      }
+    ],
+    "mrt-bukit-panjang": [
+      {
+        "code": "BP6",
+        "name": "Bukit Panjang LRT",
+        "color": "#6E8270"
+      },
+      {
+        "code": "DT1",
+        "name": "Downtown Line",
+        "color": "#0354A6"
+      }
+    ],
+    "mrt-cashew": [
+      {
+        "code": "DT2",
+        "name": "Downtown Line",
+        "color": "#0354A6"
+      }
+    ],
+    "mrt-hillview": [
+      {
+        "code": "DT3",
+        "name": "Downtown Line",
+        "color": "#0354A6"
+      }
+    ],
+    "mrt-hume": [
+      {
+        "code": "DT4",
+        "name": "Downtown Line",
+        "color": "#0354A6"
+      }
+    ],
+    "mrt-beauty-world": [
+      {
+        "code": "DT5",
+        "name": "Downtown Line",
+        "color": "#0354A6"
+      }
+    ],
+    "mrt-king-albert-park": [
+      {
+        "code": "DT6",
+        "name": "Downtown Line",
+        "color": "#0354A6"
+      }
+    ],
+    "mrt-sixth-avenue": [
+      {
+        "code": "DT7",
+        "name": "Downtown Line",
+        "color": "#0354A6"
+      }
+    ],
+    "mrt-tan-kah-kee": [
+      {
+        "code": "DT8",
+        "name": "Downtown Line",
+        "color": "#0354A6"
+      }
+    ],
+    "mrt-stevens": [
+      {
+        "code": "DT10",
+        "name": "Downtown Line",
+        "color": "#0354A6"
+      },
+      {
+        "code": "TE11",
+        "name": "Thomson-East Coast Line",
+        "color": "#9D5A25"
+      }
+    ],
+    "mrt-rochor": [
+      {
+        "code": "DT13",
+        "name": "Downtown Line",
+        "color": "#0354A6"
+      }
+    ],
+    "mrt-downtown": [
+      {
+        "code": "DT17",
+        "name": "Downtown Line",
+        "color": "#0354A6"
+      }
+    ],
+    "mrt-telok-ayer": [
+      {
+        "code": "DT18",
+        "name": "Downtown Line",
+        "color": "#0354A6"
+      }
+    ],
+    "mrt-fort-canning": [
+      {
+        "code": "DT20",
+        "name": "Downtown Line",
+        "color": "#0354A6"
+      }
+    ],
+    "mrt-bencoolen": [
+      {
+        "code": "DT21",
+        "name": "Downtown Line",
+        "color": "#0354A6"
+      }
+    ],
+    "mrt-jalan-besar": [
+      {
+        "code": "DT22",
+        "name": "Downtown Line",
+        "color": "#0354A6"
+      }
+    ],
+    "mrt-bendemeer": [
+      {
+        "code": "DT23",
+        "name": "Downtown Line",
+        "color": "#0354A6"
+      }
+    ],
+    "mrt-geylang-bahru": [
+      {
+        "code": "DT24",
+        "name": "Downtown Line",
+        "color": "#0354A6"
+      }
+    ],
+    "mrt-mattar": [
+      {
+        "code": "DT25",
+        "name": "Downtown Line",
+        "color": "#0354A6"
+      }
+    ],
+    "mrt-ubi": [
+      {
+        "code": "DT27",
+        "name": "Downtown Line",
+        "color": "#0354A6"
+      }
+    ],
+    "mrt-kaki-bukit": [
+      {
+        "code": "DT28",
+        "name": "Downtown Line",
+        "color": "#0354A6"
+      }
+    ],
+    "mrt-bedok-north": [
+      {
+        "code": "DT29",
+        "name": "Downtown Line",
+        "color": "#0354A6"
+      }
+    ],
+    "mrt-bedok-reservoir": [
+      {
+        "code": "DT30",
+        "name": "Downtown Line",
+        "color": "#0354A6"
+      }
+    ],
+    "mrt-tampines-west": [
+      {
+        "code": "DT31",
+        "name": "Downtown Line",
+        "color": "#0354A6"
+      }
+    ],
+    "mrt-tampines-east": [
+      {
+        "code": "DT33",
+        "name": "Downtown Line",
+        "color": "#0354A6"
+      }
+    ],
+    "mrt-upper-changi": [
+      {
+        "code": "DT34",
+        "name": "Downtown Line",
+        "color": "#0354A6"
+      }
+    ],
+    "mrt-woodlands-north": [
+      {
+        "code": "TE1",
+        "name": "Thomson-East Coast Line",
+        "color": "#9D5A25"
+      }
+    ],
+    "mrt-woodlands-south": [
+      {
+        "code": "TE3",
+        "name": "Thomson-East Coast Line",
+        "color": "#9D5A25"
+      }
+    ],
+    "mrt-springleaf": [
+      {
+        "code": "TE4",
+        "name": "Thomson-East Coast Line",
+        "color": "#9D5A25"
+      }
+    ],
+    "mrt-lentor": [
+      {
+        "code": "TE5",
+        "name": "Thomson-East Coast Line",
+        "color": "#9D5A25"
+      }
+    ],
+    "mrt-mayflower": [
+      {
+        "code": "TE6",
+        "name": "Thomson-East Coast Line",
+        "color": "#9D5A25"
+      }
+    ],
+    "mrt-bright-hill": [
+      {
+        "code": "TE7",
+        "name": "Thomson-East Coast Line",
+        "color": "#9D5A25"
+      }
+    ],
+    "mrt-upper-thomson": [
+      {
+        "code": "TE8",
+        "name": "Thomson-East Coast Line",
+        "color": "#9D5A25"
+      }
+    ],
+    "mrt-napier": [
+      {
+        "code": "TE12",
+        "name": "Thomson-East Coast Line",
+        "color": "#9D5A25"
+      }
+    ],
+    "mrt-orchard-boulevard": [
+      {
+        "code": "TE13",
+        "name": "Thomson-East Coast Line",
+        "color": "#9D5A25"
+      }
+    ],
+    "mrt-great-world": [
+      {
+        "code": "TE15",
+        "name": "Thomson-East Coast Line",
+        "color": "#9D5A25"
+      }
+    ],
+    "mrt-havelock": [
+      {
+        "code": "TE16",
+        "name": "Thomson-East Coast Line",
+        "color": "#9D5A25"
+      }
+    ],
+    "mrt-maxwell": [
+      {
+        "code": "TE18",
+        "name": "Thomson-East Coast Line",
+        "color": "#9D5A25"
+      }
+    ],
+    "mrt-shenton-way": [
+      {
+        "code": "TE19",
+        "name": "Thomson-East Coast Line",
+        "color": "#9D5A25"
+      }
+    ],
+    "mrt-gardens-by-the-bay": [
+      {
+        "code": "TE22",
+        "name": "Thomson-East Coast Line",
+        "color": "#9D5A25"
+      }
+    ],
+    "mrt-tanjong-rhu": [
+      {
+        "code": "TE23",
+        "name": "Thomson-East Coast Line",
+        "color": "#9D5A25"
+      }
+    ],
+    "mrt-katong-park": [
+      {
+        "code": "TE24",
+        "name": "Thomson-East Coast Line",
+        "color": "#9D5A25"
+      }
+    ],
+    "mrt-tanjong-katong": [
+      {
+        "code": "TE25",
+        "name": "Thomson-East Coast Line",
+        "color": "#9D5A25"
+      }
+    ],
+    "mrt-marine-parade": [
+      {
+        "code": "TE26",
+        "name": "Thomson-East Coast Line",
+        "color": "#9D5A25"
+      }
+    ],
+    "mrt-marine-terrace": [
+      {
+        "code": "TE27",
+        "name": "Thomson-East Coast Line",
+        "color": "#9D5A25"
+      }
+    ],
+    "mrt-siglap": [
+      {
+        "code": "TE28",
+        "name": "Thomson-East Coast Line",
+        "color": "#9D5A25"
+      }
+    ],
+    "mrt-bayshore": [
+      {
+        "code": "TE29",
+        "name": "Thomson-East Coast Line",
+        "color": "#9D5A25"
+      }
+    ],
+    "mrt-south-view": [
+      {
+        "code": "BP2",
+        "name": "Bukit Panjang LRT",
+        "color": "#6E8270"
+      }
+    ],
+    "mrt-keat-hong": [
+      {
+        "code": "BP3",
+        "name": "Bukit Panjang LRT",
+        "color": "#6E8270"
+      }
+    ],
+    "mrt-teck-whye": [
+      {
+        "code": "BP4",
+        "name": "Bukit Panjang LRT",
+        "color": "#6E8270"
+      }
+    ],
+    "mrt-phoenix": [
+      {
+        "code": "BP5",
+        "name": "Bukit Panjang LRT",
+        "color": "#6E8270"
+      }
+    ],
+    "mrt-petir": [
+      {
+        "code": "BP7",
+        "name": "Bukit Panjang LRT",
+        "color": "#6E8270"
+      }
+    ],
+    "mrt-pending": [
+      {
+        "code": "BP8",
+        "name": "Bukit Panjang LRT",
+        "color": "#6E8270"
+      }
+    ],
+    "mrt-bangkit": [
+      {
+        "code": "BP9",
+        "name": "Bukit Panjang LRT",
+        "color": "#6E8270"
+      }
+    ],
+    "mrt-fajar": [
+      {
+        "code": "BP10",
+        "name": "Bukit Panjang LRT",
+        "color": "#6E8270"
+      }
+    ],
+    "mrt-segar": [
+      {
+        "code": "BP11",
+        "name": "Bukit Panjang LRT",
+        "color": "#6E8270"
+      }
+    ],
+    "mrt-jelapang": [
+      {
+        "code": "BP12",
+        "name": "Bukit Panjang LRT",
+        "color": "#6E8270"
+      }
+    ],
+    "mrt-senja": [
+      {
+        "code": "BP13",
+        "name": "Bukit Panjang LRT",
+        "color": "#6E8270"
+      }
+    ],
+    "mrt-compassvale": [
+      {
+        "code": "SE1",
+        "name": "Sengkang LRT",
+        "color": "#6E8270"
+      }
+    ],
+    "mrt-rumbia": [
+      {
+        "code": "SE2",
+        "name": "Sengkang LRT",
+        "color": "#6E8270"
+      }
+    ],
+    "mrt-bakau": [
+      {
+        "code": "SE3",
+        "name": "Sengkang LRT",
+        "color": "#6E8270"
+      }
+    ],
+    "mrt-kangkar": [
+      {
+        "code": "SE4",
+        "name": "Sengkang LRT",
+        "color": "#6E8270"
+      }
+    ],
+    "mrt-ranggung": [
+      {
+        "code": "SE5",
+        "name": "Sengkang LRT",
+        "color": "#6E8270"
+      }
+    ],
+    "mrt-cheng-lim": [
+      {
+        "code": "SW1",
+        "name": "Sengkang LRT",
+        "color": "#6E8270"
+      }
+    ],
+    "mrt-farmway": [
+      {
+        "code": "SW2",
+        "name": "Sengkang LRT",
+        "color": "#6E8270"
+      }
+    ],
+    "mrt-kupang": [
+      {
+        "code": "SW3",
+        "name": "Sengkang LRT",
+        "color": "#6E8270"
+      }
+    ],
+    "mrt-thanggam": [
+      {
+        "code": "SW4",
+        "name": "Sengkang LRT",
+        "color": "#6E8270"
+      }
+    ],
+    "mrt-fernvale": [
+      {
+        "code": "SW5",
+        "name": "Sengkang LRT",
+        "color": "#6E8270"
+      }
+    ],
+    "mrt-layar": [
+      {
+        "code": "SW6",
+        "name": "Sengkang LRT",
+        "color": "#6E8270"
+      }
+    ],
+    "mrt-tongkang": [
+      {
+        "code": "SW7",
+        "name": "Sengkang LRT",
+        "color": "#6E8270"
+      }
+    ],
+    "mrt-renjong": [
+      {
+        "code": "SW8",
+        "name": "Sengkang LRT",
+        "color": "#6E8270"
+      }
+    ],
+    "mrt-cove": [
+      {
+        "code": "PE1",
+        "name": "Punggol LRT",
+        "color": "#6E8270"
+      }
+    ],
+    "mrt-meridian": [
+      {
+        "code": "PE2",
+        "name": "Punggol LRT",
+        "color": "#6E8270"
+      }
+    ],
+    "mrt-coral-edge": [
+      {
+        "code": "PE3",
+        "name": "Punggol LRT",
+        "color": "#6E8270"
+      }
+    ],
+    "mrt-riviera": [
+      {
+        "code": "PE4",
+        "name": "Punggol LRT",
+        "color": "#6E8270"
+      }
+    ],
+    "mrt-kadaloor": [
+      {
+        "code": "PE5",
+        "name": "Punggol LRT",
+        "color": "#6E8270"
+      }
+    ],
+    "mrt-oasis": [
+      {
+        "code": "PE6",
+        "name": "Punggol LRT",
+        "color": "#6E8270"
+      }
+    ],
+    "mrt-damai": [
+      {
+        "code": "PE7",
+        "name": "Punggol LRT",
+        "color": "#6E8270"
+      }
+    ],
+    "mrt-sam-kee": [
+      {
+        "code": "PW1",
+        "name": "Punggol LRT",
+        "color": "#6E8270"
+      }
+    ],
+    "mrt-teck-lee": [
+      {
+        "code": "PW2",
+        "name": "Punggol LRT",
+        "color": "#6E8270"
+      }
+    ],
+    "mrt-punggol-point": [
+      {
+        "code": "PW3",
+        "name": "Punggol LRT",
+        "color": "#6E8270"
+      }
+    ],
+    "mrt-samudera": [
+      {
+        "code": "PW4",
+        "name": "Punggol LRT",
+        "color": "#6E8270"
+      }
+    ],
+    "mrt-nibong": [
+      {
+        "code": "PW5",
+        "name": "Punggol LRT",
+        "color": "#6E8270"
+      }
+    ],
+    "mrt-sumang": [
+      {
+        "code": "PW6",
+        "name": "Punggol LRT",
+        "color": "#6E8270"
+      }
+    ],
+    "mrt-soo-teck": [
+      {
+        "code": "PW7",
+        "name": "Punggol LRT",
+        "color": "#6E8270"
+      }
+    ]
+  }
+}
